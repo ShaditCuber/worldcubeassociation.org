@@ -9,3 +9,4 @@ bin/* text eol=lf
 Dockerfile* text eol=lf
 .env* text eol=lf
 docker/* text eol=lf
+*.txt text eol=lf
